@@ -170,4 +170,6 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 - **Automated Email Notifications**: Email alerts for new connection requests and job postings.
 - **Resume Builder & Feedback**: Allow students to submit resumes for alumni review.
 
+<img width="11304" height="5232" alt="harshpratapsinghhh-alumnihub-diagram" src="https://github.com/user-attachments/assets/83ab6874-efd1-4f52-92ea-1ec576df8727" />
+
 ---
